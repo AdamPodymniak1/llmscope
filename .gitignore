@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Created when a notebook is run locally (the notebooks write the library and clone their sources next to themselves)
+llmscope.py
+!src/llmscope.py
+mclens.py
+!src/mclens.py
+mclens_out/
+flags/
+circuit-tracer/
+jacobian-lens/
+repository/
+slices/
+
+# Outputs: exported graphs, fitted lenses, checkpoints
+*.html
+graph_files/
+*.pt
+*.safetensors
+
+# Secrets
+.env
+*.token

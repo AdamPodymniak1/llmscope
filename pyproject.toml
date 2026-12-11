@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmscope"
+version = "0.1.0"
+description = "Look inside language models from a notebook: attribution graphs, Jacobian lens, activation patching, steering and probes"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["interpretability", "mechanistic-interpretability", "attribution-graphs", "transcoders", "logit-lens"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# `import llmscope` needs nothing but the standard library; heavy packages are imported when first used.
+dependencies = []
+
+[project.optional-dependencies]
+# For the model tools. jlens and circuit-tracer are fetched by llmscope.setup() (they are installed from their repositories).
+full = ["torch", "transformers>=4.56", "huggingface_hub", "pandas", "scipy", "matplotlib", "ipython"]
+# For mclens (vision-language models). Qwen3-VL needs transformers 4.57 or later.
+vlm = ["torch", "numpy", "transformers>=4.57", "accelerate", "datasets", "pandas", "scipy", "matplotlib", "pillow"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["llmscope", "mclens"]
