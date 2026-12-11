@@ -47,7 +47,8 @@ import mclens as mc
 vlm = mc.VLM.load("qwen3-vl-2b")                       # see PRESETS in src/mclens.py
 ```
 
-More in [docs/usage.md](docs/usage.md). Other docs: [reading the graphs](docs/reading-graphs.md),
+More in [docs/usage.md](docs/usage.md). How the lenses work: [Jacobian lens](docs/jacobian-lens.md) and
+[MC-Lens](docs/mc-lens.md). Other docs: [reading the graphs](docs/reading-graphs.md),
 [models and hardware](docs/models.md), [troubleshooting](docs/troubleshooting.md).
 
 ## What is verified
